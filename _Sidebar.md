@@ -1,1 +1,1 @@
-### Кандидат
+### [Кандидат](https://github.com/IsaevAndrew/RecruitmentAgency/wiki/%D0%9A%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82)
